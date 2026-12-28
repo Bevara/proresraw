@@ -1,0 +1,38 @@
+{
+    "name": "proresraw",
+    "version": "1.0.0",
+    "description": "Apple ProRes RAW decoder",
+    "filters": [
+        "prrdec"
+    ],
+    "help": "This filter decodes Apple ProRes RAW and ProRes RAW HQ, the samples of the sensor of a camera, and develops them: white balance, colours and curve of BT.709, in YUV 4:2:0, 8 bits.",
+    "support": [
+        "video"
+    ],
+    "sources": "https://github.com/Bevara/proresraw",
+    "filter_source": {
+        "prrdec": "dec_prores_raw.c"
+    },
+    "Format": [
+        "Apple ProRes RAW",
+        "Apple ProRes RAW HQ"
+    ],
+    "using": ["mm_solver_1.0.1", "mm_solver_1.0.2", "mm_solver_1.0.3", "mm_solver_1.0.4", "mm_solver_1.0.5", "mm_solver_1.0.6", "mm_solver_1.0.7", "mm_solver_1.0.8", "mm_solver_1.0.9", "mm_solver_1.0.10", "mm_solver_1.0.11", "mm_solver_1.0.14", "mm_solver_1.0.15", "mm_solver_1.0.17", "mm_solver_1.0.18", "mm_solver_1.0.19"],
+    "runtime": {
+        "prrdec": {
+            "outputs": [
+                {
+                    "property": "GF_PROP_PID_PIXFMT",
+                    "format": [
+                        "GF_PIXEL_YUV"
+                    ]
+                }
+            ]
+        }
+    },
+    "patents": {
+        "status": "under-review",
+        "note": "ProRes RAW is a format of Apple, who licenses it to the makers of cameras and software; compressed raw video in cameras is the subject of patents of RED (now Nikon), and no search has been made",
+        "checked": "2026-12-28"
+    }
+}
